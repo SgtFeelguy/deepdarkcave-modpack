@@ -1018,7 +1018,7 @@ hash = "b5c30321b46cfaa521645a04aff89d2804d8167a25bb23ad4b1ae8da73093a2f"
 
 [[files]]
 file = "servers.dat"
-hash = "e29334287c9aa78b57c8aab91ddba7ad9ed37fc5f929b3ad0b0fba7499d8c6d5"
+hash = "ee6c9eb6cac6ef86b615c1bac72e85e7f5fc979b5408f48d5d0988df03ac97f4"
 
 [[files]]
 file = "обновить_сборку.bat"
