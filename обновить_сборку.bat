@@ -8,7 +8,7 @@ git add .
 git commit -m "Обновление сборки"
 
 echo [3/3] Отправка на GitHub...
-git push
+git push --force
 
 echo.
 echo Готово! Обновление опубликовано на GitHub.
