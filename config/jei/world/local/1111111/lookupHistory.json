@@ -1,7 +1,0 @@
-[
-  {"version":1},
-  {"ingredient":{"id":"oasis:leather"},"type":"item_stack","bookmarkType":"INGREDIENT"},
-  {"ingredient":{"id":"scguns:energy_core"},"type":"item_stack","bookmarkType":"INGREDIENT"},
-  {"ingredient":{"id":"scguns:plasma_core"},"type":"item_stack","bookmarkType":"INGREDIENT"},
-  {"ingredient":{"id":"scguns:plasmabuss","components":"{\"minecraft:custom_data\":{AmmoCount:7,DrawnTick:21,GeckoLibID:1L,IsDrawing:1b,IsDrawn:1b,\"epicscorch:Initialized\":1b}}"},"type":"item_stack","bookmarkType":"INGREDIENT"}
-]
