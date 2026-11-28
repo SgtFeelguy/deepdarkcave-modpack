@@ -1,0 +1,13 @@
+filename = 'goblins_tyranny-neoforge-1.21.1-1.2.5.jar'
+name = "Goblin's Tyranny"
+side = 'both'
+
+[download]
+hash = '4888f7e5f361a44ce0b81fdd409b996aa43c0c39'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 9350435
+project-id = 1020500

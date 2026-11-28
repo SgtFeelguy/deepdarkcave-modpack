@@ -1,0 +1,13 @@
+name = "LUMINOUS: MONSTERS"
+filename = "Luminous-Monsters-V1.3.1-NeoForge-1.21.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "9ca7084ccee2ac875da37815fb10cd94359659ff"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9388896
+project-id = 1066090

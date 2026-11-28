@@ -1,0 +1,13 @@
+filename = 'ambush-1.1.9.jar'
+name = 'Create Aeronautics: AMBUSH'
+side = 'both'
+
+[download]
+hash = '721626bc6c18bec30244ea9a71c0d0fbf284127cfa7416179450f1c6fd7675c4435a36874711c015334130ff6522eefabfa1d0684e04808fe45fab347ab1e460'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/9sJ2Gcnx/versions/7J7DosEm/ambush-1.1.9.jar'
+
+[update.modrinth]
+mod-id = '9sJ2Gcnx'
+version = '7J7DosEm'

@@ -1,0 +1,24 @@
+[cryogenic_screen_effect]
+	#Enable the turquoise cryogenic afterglow.
+	enabled = true
+	#Enable the brief cyan-white flash at the start of exposure.
+	cyan_flash = true
+	#Render frost around the edge of the screen.
+	frost_vignette = true
+	#Personal intensity multiplier for the complete screen effect.
+	# Default: 1.0
+	# Range: 0.0 ~ 2.0
+	intensity = 1.0
+	#Personal cap for one cryogenic afterglow.
+	# Default: 30
+	# Range: 1 ~ 60
+	max_duration_seconds = 30
+	#Shorten and soften the initial bright flash.
+	reduced_flashing = false
+	#Accessibility mode: removes the white flash and strongly reduces overlay intensity.
+	photosensitive_mode = false
+
+[containment_field]
+	#Client-only Projector field visualization quality. Does not affect server mechanics.
+	#Allowed Values: OFF, LOW, NORMAL, HIGH
+	effects = "NORMAL"

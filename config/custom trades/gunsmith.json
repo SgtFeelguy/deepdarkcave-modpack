@@ -1,0 +1,121 @@
+{
+  "profession": "scguns:gunsmith",
+  "removeOtherTrades": true,
+  "maxTrades": 2,
+  "trades": [
+    {
+      "offer": { "itemKey": "createdeco:copper_coin", "amount": 8 },
+      "request": { "itemKey": "scguns:small_copper_casing", "amount": 6 },
+      "tradeExp": 2, "maxUses": 10, "priceMultiplier": 0.02, "demand": 0, "tradeLevel": 1,
+      "UTID": "scguns_sell_copper_casing"
+    },
+    {
+      "offer": { "itemKey": "createdeco:copper_coin", "amount": 10 },
+      "request": { "itemKey": "minecraft:iron_ingot", "amount": 4 },
+      "tradeExp": 5, "maxUses": 12, "priceMultiplier": 0.02, "demand": 0, "tradeLevel": 1,
+      "UTID": "scguns_sell_iron"
+    },
+    {
+      "offer": { "itemKey": "createdeco:copper_coin", "amount": 12 },
+      "request": { "itemKey": "scguns:buckshot", "amount": 4 },
+      "tradeExp": 5, "maxUses": 16, "priceMultiplier": 0.02, "demand": 0, "tradeLevel": 1,
+      "UTID": "scguns_sell_buckshot"
+    },
+    {
+      "offer": { "itemKey": "scguns:gun_grip", "amount": 1 },
+      "request": { "itemKey": "createdeco:iron_coin", "amount": 3 },
+      "tradeExp": 2, "maxUses": 10, "priceMultiplier": 0.02, "demand": 0, "tradeLevel": 1,
+      "UTID": "scguns_buy_grip"
+    },
+    {
+      "offer": { "itemKey": "scguns:gun_barrel", "amount": 1 },
+      "request": { "itemKey": "createdeco:iron_coin", "amount": 4 },
+      "tradeExp": 2, "maxUses": 10, "priceMultiplier": 0.02, "demand": 0, "tradeLevel": 1,
+      "UTID": "scguns_buy_barrel"
+    },
+    {
+      "offer": { "itemKey": "scguns:small_casing_mold", "amount": 1 },
+      "request": { "itemKey": "createdeco:iron_coin", "amount": 3 },
+      "tradeExp": 10, "maxUses": 3, "priceMultiplier": 0.05, "demand": 0, "tradeLevel": 1,
+      "UTID": "scguns_buy_small_mold"
+    },
+    {
+      "offer": { "itemKey": "scguns:small_iron_casing", "amount": 8 },
+      "request": { "itemKey": "createdeco:iron_coin", "amount": 1 },
+      "tradeExp": 10, "maxUses": 10, "priceMultiplier": 0.05, "demand": 0, "tradeLevel": 1,
+      "UTID": "scguns_buy_iron_casing"
+    },
+    {
+      "offer": { "itemKey": "createdeco:iron_coin", "amount": 1 },
+      "request": { "itemKey": "scguns:anthralite_ingot", "amount": 3 },
+      "tradeExp": 10, "maxUses": 12, "priceMultiplier": 0.05, "demand": 0, "tradeLevel": 1,
+      "UTID": "scguns_sell_anthralite"
+    },
+    {
+      "offer": { "itemKey": "scguns:copper_blueprint", "amount": 1 },
+      "request": { "itemKey": "createdeco:gold_coin", "amount": 1 },
+      "tradeExp": 12, "maxUses": 2, "priceMultiplier": 0.05, "demand": 0, "tradeLevel": 2,
+      "UTID": "scguns_buy_copper_blueprint"
+    },
+    {
+      "offer": { "itemKey": "scguns:laser_sight", "amount": 1 },
+      "request": { "itemKey": "createdeco:iron_coin", "amount": 6 },
+      "tradeExp": 15, "maxUses": 6, "priceMultiplier": 0.05, "demand": 0, "tradeLevel": 3,
+      "UTID": "scguns_buy_laser"
+    },
+    {
+      "offer": { "itemKey": "scguns:rifle_ammo_box", "amount": 1 },
+      "request": { "itemKey": "createdeco:iron_coin", "amount": 5 },
+      "tradeExp": 15, "maxUses": 6, "priceMultiplier": 0.05, "demand": 0, "tradeLevel": 3,
+      "UTID": "scguns_buy_ammo_box"
+    },
+    {
+      "offer": { "itemKey": "scguns:extended_mag", "amount": 1 },
+      "request": { "itemKey": "createdeco:iron_coin", "amount": 5 },
+      "tradeExp": 10, "maxUses": 10, "priceMultiplier": 0.05, "demand": 0, "tradeLevel": 3,
+      "UTID": "scguns_buy_ext_mag"
+    },
+    {
+      "offer": { "itemKey": "scguns:musket", "amount": 1 },
+      "request": { "itemKey": "createdeco:iron_coin", "amount": 10 },
+      "tradeExp": 12, "maxUses": 2, "priceMultiplier": 0.05, "demand": 0, "tradeLevel": 3,
+      "UTID": "scguns_buy_musket"
+    },
+    {
+      "offer": { "itemKey": "scguns:speed_mag", "amount": 1 },
+      "request": { "itemKey": "createdeco:gold_coin", "amount": 1 },
+      "tradeExp": 20, "maxUses": 4, "priceMultiplier": 0.05, "demand": 0, "tradeLevel": 4,
+      "UTID": "scguns_buy_speed_mag"
+    },
+    {
+      "offer": { "itemKey": "scguns:long_scope", "amount": 1 },
+      "request": { "itemKey": "createdeco:gold_coin", "amount": 1 },
+      "tradeExp": 20, "maxUses": 4, "priceMultiplier": 0.05, "demand": 0, "tradeLevel": 4,
+      "UTID": "scguns_buy_scope"
+    },
+    {
+      "offer": { "itemKey": "scguns:large_casing_mold", "amount": 1 },
+      "request": { "itemKey": "createdeco:iron_coin", "amount": 8 },
+      "tradeExp": 20, "maxUses": 5, "priceMultiplier": 0.05, "demand": 0, "tradeLevel": 4,
+      "UTID": "scguns_buy_large_mold"
+    },
+    {
+      "offer": { "itemKey": "scguns:fencer_carabine", "amount": 1 },
+      "request": { "itemKey": "createdeco:gold_coin", "amount": 2 },
+      "tradeExp": 20, "maxUses": 2, "priceMultiplier": 0.05, "demand": 0, "tradeLevel": 4,
+      "UTID": "scguns_buy_fencer"
+    },
+    {
+      "offer": { "itemKey": "scguns:iron_blueprint", "amount": 1 },
+      "request": { "itemKey": "createdeco:gold_coin", "amount": 3 },
+      "tradeExp": 30, "maxUses": 1, "priceMultiplier": 0.05, "demand": 0, "tradeLevel": 5,
+      "UTID": "scguns_buy_iron_blueprint"
+    },
+    {
+      "offer": { "itemKey": "scguns:wrecker_blueprint", "amount": 1 },
+      "request": { "itemKey": "createdeco:netherite_coin", "amount": 1 },
+      "tradeExp": 25, "maxUses": 2, "priceMultiplier": 0.05, "demand": 0, "tradeLevel": 5,
+      "UTID": "scguns_buy_wrecker_blueprint"
+    }
+  ]
+}

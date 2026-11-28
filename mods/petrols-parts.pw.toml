@@ -1,0 +1,13 @@
+name = "Petrol's Parts (Create add-on)"
+filename = "petrolsparts-1.21.1-1.3.8.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "1d2792c0c687792a836c01308c090a27d30575e7"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9725254
+project-id = 1093607

@@ -1,0 +1,13 @@
+name = "MCA: Reputation"
+filename = "mcareputation-0.6.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "9980e41ae01acffc3c2ee0c0af2e79b595acf59f"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9023880
+project-id = 1656551

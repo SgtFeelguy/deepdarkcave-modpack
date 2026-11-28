@@ -1,0 +1,13 @@
+name = "Create: Manned Cannons, An Ambush Addon"
+filename = "manned_cannons-0.1.5.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "da87797302f7ff7906737bcfd2808bf77533a650"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9459042
+project-id = 1662453

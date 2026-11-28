@@ -1,0 +1,216 @@
+[reactor]
+	#If false, an overheated reactor just shuts down instead of exploding.
+	meltdownEnabled = true
+	#How an unprotected reactor ends when it melts down.
+	#ARCADE: the big kaboom. A two-stage blast leaves the building in ruins, throws the core out over the land, spreads fallout
+	#        and can tear a resonance cascade.
+	#REALISTIC: a core meltdown. A steam explosion wrecks about ten blocks around the core, the molten core (corium) melts
+	#        its way down and the ground around is contaminated; no fallout cloud and no cascade.
+	#Allowed Values: ARCADE, REALISTIC
+	disasterMode = "ARCADE"
+	#If true, a reactor that melts down during a prompt critical power excursion above 4x full power tears a
+	#resonance cascade: rifts open around the ruin for a few minutes (lightning, displaced blocks and creatures, gravity
+	#anomalies) and leave scars of the other side behind. False: such a reactor only explodes.
+	resonanceCascade = true
+	#A deep geological repository vault only seals when it lies at or below this height (the deep rock).
+	# Default: -32
+	# Range: -64 ~ 320
+	repositoryMaxY = -32
+	#If true the protection system scrams the reactor when the reactor period gets shorter than 10 seconds
+	#(the power rises tenfold in about 23 seconds). Pull the rods slowly: work out the critical position at the Physics Desk first.
+	periodTrip = true
+	#Argus, the safety AI: a small AI that watches the reactor and steps in. It reads the trends, not only the limits:
+	#it starts the pump, opens the relief valve or drives rods in a little first, and scrams only when that is not enough
+	#or a limit is about to be crossed. It hesitates for a moment before acting, like a person would.
+	#protectionSystem and periodTrip choose what it listens to. False: no automatic action of any kind; only the SCRAM button,
+	#a panel, a Redstone Link and redstone at the controller scram the reactor (with meltdownEnabled off it then only stops heating up).
+	autoScram = true
+	#How many ticks one bucket (1000 mB) of liquid uranium feeds one fuel channel at full power.
+	# Default: 12000
+	# Range: 200 ~ 1000000
+	fuelLifetimeTicks = 12000
+	#How the reactor's power is made.
+	#SIMPLE: the power follows the control rods (rods out = more power). The neutrons still obey point kinetics with
+	#        six delayed groups: a start from the source level takes about two minutes, the period stays above 10 s
+	#        at power, a scram drops the power at once and then on the 80 s period, and a light xenon swings the power.
+	#REALISTIC: reactor physics with k-effective: work out the critical rod position at the Physics Desk and pull the
+	#        rods slowly; a rod withdrawal block holds them when the power rises too fast.
+	#Allowed Values: SIMPLE, REALISTIC
+	physicsMode = "SIMPLE"
+	#Use the new reactor model (sim package: dollars of reactivity, decay heat, xenon, boil-off). False runs the old model.
+	useNewModel = true
+	#The reactor protection system (two out of four voting) scrams the reactor automatically. False: only the manual scram works.
+	protectionSystem = true
+	#Real-world seconds per game second for the slow processes (xenon, decay heat, boil-off). 120 means one real hour is 30 game seconds.
+	# Default: 60.0
+	# Range: 10.0 ~ 1000.0
+	timeCompression = 60.0
+	#How fast the control rods move, fraction of the full stroke per second. A scram is much faster.
+	# Default: 0.015
+	# Range: 0.001 ~ 1.0
+	rodSpeed = 0.015
+	#Stress units of a whole plant at 100 percent power: six steam turbines side by side.
+	# Default: 2200000.0
+	# Range: 1000.0 ~ 1.0E8
+	baseSU = 2200000.0
+	#Multiplier of the stress units of every steam turbine.
+	# Default: 1.0
+	# Range: 0.05 ~ 2.0
+	suScale = 1.0
+	#Chance that the pressuriser relief valve sticks open after it has opened (Three Mile Island). 0 disables it.
+	# Default: 0.0
+	# Range: 0.0 ~ 1.0
+	stuckValveChance = 0.0
+	#If true, a running reactor now and then has a small incident: a coolant disturbance that heats it up, a spurious trip or a burst of the relief valve.
+	randomIncidents = true
+	#If false, hydrogen explosions and containment failures are switched off.
+	accidentsEnabled = true
+	#Core temperature in degrees C at which autoScram inserts all rods. Normal running is about 300 to 650.
+	# Default: 1000.0
+	# Range: 300.0 ~ 1700.0
+	scramTemperature = 1000.0
+	#Core temperature in degrees C at which the fuel melts down. Keep it above scramTemperature.
+	# Default: 1800.0
+	# Range: 1100.0 ~ 5000.0
+	meltdownTemperature = 1800.0
+	#Most water in mB/s that flows from the Cold Leg into the vessel. Full power boils about 28800 mB/s.
+	# Default: 48000
+	# Range: 1000 ~ 1000000
+	feedWaterPerSecond = 48000
+	#Realistic mode: the rods stop coming out while the power rises fast, and go on once it settles. They never move in by themselves.
+	#False: the rods follow the slider and a fast pull ends in the short period trip.
+	rodWithdrawalBlock = true
+	#Simple mode: seconds in which the power, once near where the rods put it, covers two thirds of the rest.
+	# Default: 8.0
+	# Range: 0.5 ~ 120.0
+	simpleResponseSeconds = 8.0
+
+[steam]
+	#Steam of one sixth of a reactor at full power, millibuckets per second (the plant heat sink is turbinesPerPlant x this).
+	# Default: 2400
+	# Range: 100 ~ 100000
+	generatorMaxOutput = 2400
+	#True: a Steam Turbine lets its used steam out of the top as Exhaust Steam. A Low Pressure Turbine gets more power out of it,
+	#and a Radiator or a Low Pressure Turbine turns it back into water. A Steam Vent lets it out.
+	#False: the old behaviour, the Steam Turbine lets out water straight away.
+	turbineExhaustSteam = true
+	#Power of a Low Pressure Turbine per millibucket of exhaust steam, as a fraction of a Steam Turbine's power per millibucket of steam.
+	# Default: 0.5
+	# Range: 0.0 ~ 10.0
+	lowPressurePower = 0.5
+	#If true the steam that a turbine uses comes out of its top as water (closed circuit), so the water can go back to the tank.
+	#If false the steam is simply used up.
+	condensateReturn = true
+	#Steam a Radiator condenses with no fan blowing at it, millibuckets per second.
+	# Default: 20
+	# Range: 0 ~ 1000000
+	radiatorBaseSteam = 20
+	#Extra steam a Radiator condenses for every RPM of Encased Fans blowing at it (fans add up), mB/s per RPM.
+	#At the default a 256 RPM fan takes the 2400 mB/s of one turbine.
+	# Default: 10.0
+	# Range: 0.0 ~ 10000.0
+	radiatorSteamPerRpm = 10.0
+	#Steam left in tanks and pipes slowly turns into water by itself (the old behaviour; a Blaze Burner under a tank stops it).
+	#False: steam only condenses in a Radiator or a Low Pressure Turbine.
+	passiveCondensation = false
+	#Steam (or Exhaust Steam) that one Steam Vent lets out into the air, millibuckets per second. The water is lost.
+	# Default: 2400
+	# Range: 10 ~ 1000000
+	ventSteam = 2400
+	#Millibuckets of steam that one millibucket of water becomes (limited by the capacity of the tank).
+	# Default: 1.0
+	# Range: 0.1 ~ 10.0
+	steamPerWater = 1.0
+	#Time constant of the turbine rotor, seconds. The rotor reaches 63 percent of its speed after this long.
+	# Default: 6.0
+	# Range: 0.0 ~ 120.0
+	turbineInertia = 6.0
+	#Turbines that share the base output of the plant (baseSU). With the default rating one turbine and one boiler per sixth of the plant.
+	# Default: 6
+	# Range: 1 ~ 64
+	turbinesPerPlant = 6
+	#Create: New Age heat that one Reactor Heat Port gives per second at full power (it carries a sixth of the plant).
+	# Default: 400.0
+	# Range: 1.0 ~ 1000000.0
+	heatPortHeat = 400.0
+	#Generator mode of the Steam Turbine (wrench it): Forge Energy for every millibucket of steam. Electricity mods
+	#take it: Create: New Age (an electrical connector in pull mode next to the turbine), Create: Power Grid (through
+	#its FE inverter), Create: Crafts & Additions, Mekanism and the like.
+	# Default: 50
+	# Range: 1 ~ 100000
+	fePerSteam = 50
+	#Stress units for one millibucket of steam per second. 0 derives it from baseSU, the number of turbines and the vent rating.
+	# Default: 0.0
+	# Range: 0.0 ~ 100000.0
+	suPerSteam = 0.0
+	#Steam that one turbine uses at full load, millibuckets per second. One turbine gives baseSU / turbinesPerPlant at this flow.
+	# Default: 2400
+	# Range: 100 ~ 100000
+	turbineMaxSteam = 2400
+	#Bar that a completely full steam side adds to the primary pressure. This is what trips the protection system when the steam cannot leave.
+	# Default: 40.0
+	# Range: 0.0 ~ 200.0
+	steamBackPressureBar = 40.0
+	#Particles and sounds of boilers, vents and turbines.
+	steamEffects = true
+
+[radiation]
+	#If false, reactors never poison players standing next to them.
+	radiationEffects = true
+	#If false, carrying raw or processed uranium never irradiates the player.
+	itemRadiation = true
+	#Time scale of exposure: one game second counts as this many real seconds of exposure.
+	#Real dose rates from uranium are tiny; without this scale nobody would ever get a dose in a play session.
+	# Default: 20000.0
+	# Range: 0.0 ~ 1.0E9
+	doseTimeScale = 20000.0
+	#How many millisievert of accumulated dose the body repairs every second.
+	# Default: 0.05
+	# Range: 0.0 ~ 1000.0
+	doseRecoveryMsvPerSecond = 0.05
+	#The body clears the accumulated dose by itself: it halves in this many seconds (600 = 10 minutes). 0 turns it off.
+	# Default: 600.0
+	# Range: 0.0 ~ 1.0E7
+	doseHalfLifeSeconds = 600.0
+	#How many centimetres of material one block counts as when radiation passes through it (shielding).
+	# Default: 10.0
+	# Range: 0.1 ~ 1000.0
+	blockThicknessCm = 10.0
+
+[worldgen]
+	#Chance per chunk of a radioactive cavern (a big cave with uranium ore in the walls) deep underground.
+	# Default: 0.03
+	# Range: 0.0 ~ 1.0
+	cavernChancePerChunk = 0.03
+	#Generate uranium ore.
+	oreEnabled = true
+	#Chance that a chunk contains a uranium vein at all. Never more than one vein per chunk.
+	# Default: 0.12
+	# Range: 0.0 ~ 1.0
+	veinChancePerChunk = 0.12
+	#Smallest vein size in blocks.
+	# Default: 1
+	# Range: 1 ~ 64
+	minVeinSize = 1
+	#Largest vein size in blocks.
+	# Default: 3
+	# Range: 1 ~ 64
+	maxVeinSize = 3
+	#Lowest Y level of a vein.
+	# Default: -64
+	# Range: -64 ~ 320
+	minY = -64
+	#Highest Y level of a vein.
+	# Default: -40
+	# Range: -64 ~ 320
+	maxY = -40
+
+#How the Control Desk shows the reactor (each player's own file in multiplayer).
+[display]
+	#The reactivity bar on the desk's main page. SUR: startup rate in decades per minute. K_EFF: the multiplication factor k.
+	#Allowed Values: SUR, K_EFF
+	reactivityReadout = "SUR"
+	#Look on CurseForge for a newer version when you join a world and show a small notice with a download link. Nothing is downloaded by itself.
+	checkUpdates = true
+	#A version you chose to skip in the update notice; it is not shown again for that version.
+	skippedUpdate = ""

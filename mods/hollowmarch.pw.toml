@@ -1,0 +1,13 @@
+name = "Hollowmarch"
+filename = "hollowmarch-1.3.0-mc1.21.1-neoforge.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "2e22a11f0b860bd7b9eda31ee9bde4e4435a0ce3"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 8352115
+project-id = 1534779

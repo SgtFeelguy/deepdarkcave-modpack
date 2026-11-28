@@ -1,0 +1,13 @@
+name = "Create Aeronautics: Harpoon by Droingo"
+filename = "droingos_harpoons_continued_1.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "fcd9edefcc0e034442b3b162b91b79f6ae1453c3"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9597247
+project-id = 1759970

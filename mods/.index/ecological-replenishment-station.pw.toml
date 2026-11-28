@@ -1,0 +1,13 @@
+filename = 'EcologicalReplenishmentStation-1.21.1-1.2.2.jar'
+name = 'Ecological Replenishment Station'
+side = 'both'
+
+[download]
+hash = '45711dd976551699f5634b11496a59c95307834c11bbdb71fd5ae76a7b993838d8552feb41f88b413a0fd4a0275fc6e00f4c04dee086f7ce925f7f5b51715873'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/9ZUnPaWe/versions/qTnvh3xQ/EcologicalReplenishmentStation-1.21.1-1.2.2.jar'
+
+[update.modrinth]
+mod-id = '9ZUnPaWe'
+version = 'qTnvh3xQ'

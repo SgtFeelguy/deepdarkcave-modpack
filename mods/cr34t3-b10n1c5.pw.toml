@@ -1,0 +1,13 @@
+name = "Cr34t3 B10n1c5"
+filename = "createbionics-2.5.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "f31934ad922b9d1525c3cc109ee178cf9badc2d3"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9057878
+project-id = 1726288

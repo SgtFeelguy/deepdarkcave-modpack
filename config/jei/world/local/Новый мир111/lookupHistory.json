@@ -1,0 +1,17 @@
+[
+  {"version":1},
+  {"ingredient":{"id":"create_the_air_wars:vihr_rocket"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"create_the_air_wars:vihr"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"create_the_air_wars:anti_aircraft_launcher"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"create_the_air_wars:rocket_engine"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"create_the_air_wars:fab_1500"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"create_the_air_wars:kh101"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"create_the_air_wars:machinegun"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"create_the_air_wars:minigun"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"create_the_air_wars:aim9x"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"create_the_air_wars:titaniumingot"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"create_the_air_wars:explosive"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"create_the_air_wars:miniexplzv"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"create_the_air_wars:nine_k_119m"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"scguns:bomb_lance","components":"{\"minecraft:custom_data\":{AmmoCount:1,DrawnTick:38,GeckoLibID:5L,IsDrawing:1b,IsDrawn:1b,\"epicscorch:Initialized\":1b}}"},"type":"item_stack","bookmarkType":"INGREDIENT"}
+]

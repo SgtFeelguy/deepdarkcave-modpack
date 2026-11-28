@@ -1,0 +1,36 @@
+{
+  "profession": "minecraft:fisherman",
+  "removeOtherTrades": true,
+  "trades": [
+    {
+      "offer": { "itemKey": "createdeco:copper_coin", "amount": 6 },
+      "request": { "itemKey": "minecraft:cod", "amount": 8 },
+      "tradeExp": 2, "maxUses": 16, "priceMultiplier": 0.05, "demand": 0, "tradeLevel": 1,
+      "UTID": "fisherman_cod_coins"
+    },
+    {
+      "offer": { "itemKey": "starcatcher:lush_bait", "amount": 4 },
+      "request": { "itemKey": "createdeco:copper_coin", "amount": 10 },
+      "tradeExp": 3, "maxUses": 12, "priceMultiplier": 0.05, "demand": 0, "tradeLevel": 1,
+      "UTID": "fisherman_lush_bait"
+    },
+    {
+      "offer": { "itemKey": "createdeco:iron_coin", "amount": 1 },
+      "request": { "itemKey": "crabbersdelight:crab", "amount": 6 },
+      "tradeExp": 5, "maxUses": 12, "priceMultiplier": 0.05, "demand": 0, "tradeLevel": 2,
+      "UTID": "fisherman_crab_coins"
+    },
+    {
+      "offer": { "itemKey": "starcatcher:cherry_bait", "amount": 4 },
+      "request": { "itemKey": "createdeco:iron_coin", "amount": 1 },
+      "tradeExp": 10, "maxUses": 10, "priceMultiplier": 0.05, "demand": 0, "tradeLevel": 3,
+      "UTID": "fisherman_cherry_bait"
+    },
+    {
+      "offer": { "itemKey": "starcatcher:legendary_bait", "amount": 1 },
+      "request": { "itemKey": "createdeco:gold_coin", "amount": 2 },
+      "tradeExp": 25, "maxUses": 4, "priceMultiplier": 0.2, "demand": 0, "tradeLevel": 5,
+      "UTID": "fisherman_legendary_bait"
+    }
+  ]
+}

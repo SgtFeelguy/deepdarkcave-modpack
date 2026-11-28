@@ -1,0 +1,13 @@
+name = "Create: Structures [addon]"
+filename = "createstructures-neoforge-1.21.1-1.0.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "7203d2966bf9160ea6e4ac8930624593b01df884"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 8825555
+project-id = 1685156

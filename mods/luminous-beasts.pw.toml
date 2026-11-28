@@ -1,0 +1,13 @@
+name = "LUMINOUS: BEASTS"
+filename = "Luminous Beasts V1.2.8 - NeoForge 1.21.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "f21037dd90a03fcf3acb554946fe3c6bc2996a2c"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9250718
+project-id = 1089627

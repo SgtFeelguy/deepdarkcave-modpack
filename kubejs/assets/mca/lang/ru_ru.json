@@ -1,0 +1,10 @@
+{
+  "dialogue.main.patrol_contract": "Взять контракт",
+  "dialogue.main.patrol_turnin": "Сдать жетоны",
+  "patrol_contract.accept": "Принято. Выдвигайся на зачистку и принеси мне 3 шифр-жетона.",
+  "patrol_turnin.check": "Сейчас проверю твои трофеи...",
+  "dialogue.main.smith_order_accept": "Взять заказ ополчения",
+  "dialogue.main.smith_order_turnin": "Сдать партию из сундука",
+  "smith_order.accept": "Нам нужно вооружить 11 ополченцев! Сложи в сундук рядом со мной: 2 Saketini Ironport, 3 Callwell Terminal, 6 Callwell, 128 медных патронов и 640 дробовых гильз.",
+  "smith_order.check": "Сейчас проверю ящики рядом с кузницей..."
+}

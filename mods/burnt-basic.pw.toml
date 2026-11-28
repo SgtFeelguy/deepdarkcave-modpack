@@ -1,0 +1,13 @@
+name = "Burnt"
+filename = "burnt_basic-1.10.5.2-neoforge-1.21.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "0d5b938303d0a1943289cc0462933a650f5874ec"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 8994453
+project-id = 1001031

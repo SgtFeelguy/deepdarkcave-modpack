@@ -1,0 +1,7 @@
+[
+  {"version":1},
+  {"ingredient":{"id":"tfmg:machine_input"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"tfmg:cable_tube"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"tfmg:heavy_machinery_casing"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"tfmg:surface_scanner"},"type":"item_stack","bookmarkType":"INGREDIENT"}
+]

@@ -1,0 +1,14 @@
+[
+  {"version":1},
+  {"ingredient":{"id":"create:large_water_wheel"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"goblins_tyranny:decoy"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"dwarfs_tyranny:separator"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"goblins_tyranny:coin"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"goblins_tyranny:deadly_liquor_item"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"dwarfs_tyranny:blackstone_pet_rock"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"dwarfs_tyranny:training_mannequin"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"dwarfs_tyranny:geode_sensor"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"dwarfs_tyranny:dwarf_netherite_armor_helmet"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"dwarfs_tyranny:dwarf_armor_chestplate"},"type":"item_stack","bookmarkType":"INGREDIENT"},
+  {"ingredient":{"id":"scguns:treated_iron_grate"},"type":"item_stack","bookmarkType":"INGREDIENT"}
+]

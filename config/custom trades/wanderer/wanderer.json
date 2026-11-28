@@ -1,0 +1,30 @@
+{
+  "profession": "minecraft:wandering_trader",
+  "removeOtherTrades": true,
+  "trades": [
+    {
+      "offer": { "itemKey": "forbidden_arcanus:arcane_crystal", "amount": 2 },
+      "request": { "itemKey": "createdeco:gold_coin", "amount": 2 },
+      "tradeExp": 10, "maxUses": 4, "priceMultiplier": 0.05, "demand": 0, "tradeLevel": 1,
+      "UTID": "wandering_arcane_crystal"
+    },
+    {
+      "offer": { "itemKey": "create:blaze_cake", "amount": 2 },
+      "request": { "itemKey": "createdeco:gold_coin", "amount": 3 },
+      "tradeExp": 10, "maxUses": 4, "priceMultiplier": 0.05, "demand": 0, "tradeLevel": 1,
+      "UTID": "wandering_blaze_cake"
+    },
+    {
+      "offer": { "itemKey": "createmetallurgy:tungsten_ingot", "amount": 2 },
+      "request": { "itemKey": "createdeco:gold_coin", "amount": 4 },
+      "tradeExp": 15, "maxUses": 3, "priceMultiplier": 0.05, "demand": 0, "tradeLevel": 1,
+      "UTID": "wandering_tungsten"
+    },
+    {
+      "offer": { "itemKey": "forbidden_arcanus:stellarite_piece", "amount": 1 },
+      "request": { "itemKey": "createdeco:netherite_coin", "amount": 2 },
+      "tradeExp": 25, "maxUses": 2, "priceMultiplier": 0.05, "demand": 0, "tradeLevel": 1,
+      "UTID": "wandering_stellarite"
+    }
+  ]
+}

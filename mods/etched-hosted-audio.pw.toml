@@ -1,0 +1,13 @@
+name = "Etched: Hosted Audio"
+filename = "etchedhostedaudio-1.0.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "abffd673d991c6ca6e2741c619607d24fb36799f"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9083392
+project-id = 1730654

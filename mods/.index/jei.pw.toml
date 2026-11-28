@@ -1,0 +1,13 @@
+filename = 'jei-1.21.1-neoforge-19.76.1.482.jar'
+name = 'Just Enough Items'
+side = 'both'
+
+[download]
+hash = 'ee7c6949127f4552e55ea05ac9f3d80e1676da51e0712912d9b7f1d7a41e9bf043fa7864232695047ade4c5b26a06e3bb3591fdc39a7720cdc3884ac62aaf0d6'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/u6dRKJwZ/versions/vlNHlgS9/jei-1.21.1-neoforge-19.76.1.482.jar'
+
+[update.modrinth]
+mod-id = 'u6dRKJwZ'
+version = 'vlNHlgS9'

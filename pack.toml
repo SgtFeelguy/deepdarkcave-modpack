@@ -1,0 +1,13 @@
+name = "packwiz curseforge detect"
+author = "packwiz curseforge detect"
+version = "1.0.0"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "2fbd3f0e6d3890952136ddf701e5e7a3ed4599e4b008844d8d51d117887dbc6d"
+
+[versions]
+minecraft = "26.3"
+quilt = "0.31.0-beta.6"

@@ -1,0 +1,13 @@
+name = "MCA: Mob Compat"
+filename = "mcamobcompat-neoforge-0.3.0-1.21.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "7ade4cfdd3d7845901214b96a291a2e5a7b8df7f"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9406141
+project-id = 1691620

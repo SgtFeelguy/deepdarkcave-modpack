@@ -1,0 +1,18 @@
+{
+  "profession": "minecraft:shepherd",
+  "removeOtherTrades": true,
+  "trades": [
+    {
+      "offer": { "itemKey": "createdeco:copper_coin", "amount": 4 },
+      "request": { "itemKey": "minecraft:white_wool", "amount": 16 },
+      "tradeExp": 2, "maxUses": 16, "priceMultiplier": 0.05, "demand": 0, "tradeLevel": 1,
+      "UTID": "shepherd_wool_coins"
+    },
+    {
+      "offer": { "itemKey": "create:white_sail", "amount": 8 },
+      "request": { "itemKey": "createdeco:iron_coin", "amount": 1 },
+      "tradeExp": 8, "maxUses": 12, "priceMultiplier": 0.05, "demand": 0, "tradeLevel": 2,
+      "UTID": "shepherd_sails"
+    }
+  ]
+}

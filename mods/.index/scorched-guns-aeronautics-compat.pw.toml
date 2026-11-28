@@ -1,0 +1,13 @@
+filename = 'scguns-aeronautics-compat-1.0.0.jar'
+name = 'Scorched Guns Aeronautics Compat'
+side = 'both'
+
+[download]
+hash = 'fc136516182d973db40c946a291c333020528818'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 9582543
+project-id = 1801381
