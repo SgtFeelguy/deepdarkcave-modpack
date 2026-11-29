@@ -349,6 +349,10 @@ file = "mods/colorwheel-neoforge-1.3.2-mc1.21.1.jar"
 hash = "6f881290ff7f71e36bba189d87c31fb104c668f01aac19ac0d003fac3cc1cd5f"
 
 [[files]]
+file = "mods/colorwheel_patcher-neoforge-1.0.5+mc1.21.1.jar"
+hash = "2285a5154739d2e9889d979e3bdf54104b56d7966dac8d43367305e5aaedcce8"
+
+[[files]]
 file = "mods/copycats-3.0.9+mc.1.21.1-neoforge.jar"
 hash = "d1efdd8688af6603dff9425299ac4547ef56a7d5cfee757716ead7853276694e"
 
