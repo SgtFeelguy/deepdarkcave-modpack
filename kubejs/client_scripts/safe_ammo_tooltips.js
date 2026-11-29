@@ -1,6 +1,5 @@
 ItemEvents.modifyTooltips(event => {
   event.add([
-    'kubejs:armored_vault',
     'sophisticatedstorage:netherite_chest',
     'sophisticatedstorage:netherite_barrel'
   ], [
