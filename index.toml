@@ -54,7 +54,7 @@ hash = "c167ef467bfbea9096412af860ae37b329db3c0bb971bd40a2baa5a41a1c66b6"
 
 [[files]]
 file = "kubejs/startup_scripts/armored_vault.js"
-hash = "80d28b53c88d67811a16db4e2e27b7e978786cceaac55f6240f52f510e9cfc82"
+hash = "706b7141544fc85826a3efcecab239548ef1d13cf640beca3ffe7bcb7fc07ef3"
 
 [[files]]
 file = "kubejs/startup_scripts/main.js"

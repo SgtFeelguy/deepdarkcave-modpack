@@ -6,13 +6,13 @@ StartupEvents.registry('block', event => {
     .displayName('Бронированный отсек боеприпасов')
     .soundType('metal')
     .hardness(8.0)
-    .resistance(1200.0) // Взрывоустойчивость как у обсидиана
+    .resistance(1200.0)
     .requiresTool(true)
     .tagBlock('minecraft:mineable/pickaxe')
     .tagBlock('minecraft:needs_iron_tool')
-    .textureAll('create:block/industrial_iron_block')
+    .texture('create:block/industrial_iron_block')
     .blockEntity(be => {
-      be.inventory(9, 6); // 54 слота (как двойной сундук), совместим с воронками и трубами Create!
+      be.inventory(9, 6); // 54 слота, совместим с воронками и конвейерами Create
       be.rightClickOpensInventory();
     });
 });
