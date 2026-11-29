@@ -21,6 +21,10 @@ file = "kubejs/client_scripts/main.js"
 hash = "3df46f0add819bf2602642215b5c62f0581ffdaaf97e77c80a8c4d966e05adcf"
 
 [[files]]
+file = "kubejs/client_scripts/safe_ammo_tooltips.js"
+hash = "8df3559cd2a5b547043c96437f7c7acc7f32adf73c271a94f2638bfecbd4f00f"
+
+[[files]]
 file = "kubejs/config/client.json"
 hash = "0aeb4cb329b896e33a0777a1683b0b813a6f2f0adc5bc2cf3e6d10e18e442fef"
 
@@ -47,6 +51,10 @@ hash = "1c6cdeeff5ef0278296726c8e8d60ef2b442ca47e9dc3c2a26a931c4e82748ba"
 [[files]]
 file = "kubejs/server_scripts/village_guards_gear.js"
 hash = "c167ef467bfbea9096412af860ae37b329db3c0bb971bd40a2baa5a41a1c66b6"
+
+[[files]]
+file = "kubejs/startup_scripts/armored_vault.js"
+hash = "80d28b53c88d67811a16db4e2e27b7e978786cceaac55f6240f52f510e9cfc82"
 
 [[files]]
 file = "kubejs/startup_scripts/main.js"
