@@ -432,3 +432,10 @@ BlockEvents.broken('kubejs:gun_tripod', event => {
     disp.discard();
   }
 });
+
+// Автоматический поворот треноги по взгляду игрока при установке
+BlockEvents.placed('kubejs:gun_tripod', event => {
+  if (!event.entity) return;
+  let facing = String(event.entity.horizontalFacing);
+  event.block.set('kubejs:gun_tripod', { facing: facing });
+});

@@ -1,5 +1,5 @@
 // =========================================================================
-// РЕГИСТРАЦИЯ БЛОКА ОРУЖЕЙНОЙ ТРЕНОГИ (KubeJS 7 / NeoForge 1.21.1)
+// РЕГИСТРАЦИЯ БЛОКА ОРУЖЕЙНОЙ ТРЕНОГИ С ГОРИЗОНТАЛЬНЫМ ПОВОРОТОМ (KubeJS 7)
 // =========================================================================
 StartupEvents.registry('block', event => {
   event.create('gun_tripod')
@@ -9,7 +9,7 @@ StartupEvents.registry('block', event => {
     .resistance(6.0)
     .notSolid()
     .defaultCutout()
-    .horizontalPlacement()
+    .property(BlockProperties.HORIZONTAL_FACING)
     .box(1, 0, 1, 15, 10, 15)
     .tagBlock('minecraft:mineable/pickaxe');
 });
