@@ -125,6 +125,10 @@ file = "mods/Design-n-Decor-1.21.1-2.2b.jar"
 hash = "af0264e8ba44b77744d9a6173b79fcc39758c5b975fbb377d4000e85bfcd2c8f"
 
 [[files]]
+file = "mods/DnDesires-1.21.1-2.3a-BETA.jar"
+hash = "d3f7f2384e8327c81671f2d48df15a0bba98ef04b727a430079cfc9145a7a379"
+
+[[files]]
 file = "mods/EasyAnvils-v21.1.0-1.21.1-NeoForge.jar"
 hash = "dcd0e562710a639b4fdd60a7500dc9404c6fbd1007215a088248ce1c57ccc6dc"
 
@@ -251,6 +255,10 @@ hash = "ce4b200f7eff30ffad9a6fdfbc4e61f57264dbbfd6180f18c2a37230150c41d7"
 [[files]]
 file = "mods/ScorchedGuns-1.5.jar"
 hash = "6a4237c518fa36a56d3bf2a269fad508e2f4053a51e9c43381709b09806c2001"
+
+[[files]]
+file = "mods/SereneSeasons-neoforge-1.21.1-10.1.0.9.jar"
+hash = "ce8cf6bd31f70b794fe97d88b4cd2beb45f83387fe20c8dcf39c92121ccaa723"
 
 [[files]]
 file = "mods/SimplyBows-neoforge-0.1.4-1.21.1.jar"
@@ -461,8 +469,8 @@ file = "mods/createbigcannons-5.11.7+mc.1.21.1.jar"
 hash = "ea017ab94637032d039899d88404838d173fa0e6286657cae6a6c3af459e87ca"
 
 [[files]]
-file = "mods/createbionics-2.5.0.jar"
-hash = "d455229df564c544e6eda526ab5fa2ea728d2a2cb9b6c84064e16448144ef09b"
+file = "mods/createbionics-2.5.3.jar"
+hash = "2f026ce97461e8238cf0e4a13f6f33b063e78fe26ae044eece56893238d015ed"
 
 [[files]]
 file = "mods/createdeco-2.1.3.jar"
