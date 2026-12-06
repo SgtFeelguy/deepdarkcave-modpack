@@ -1013,10 +1013,6 @@ file = "mods/starcatcher_delight-3.2-NEOFORGE-1.21.1.jar"
 hash = "4174abcc80e64447ea349404f0975bb9ddeb1fadcc9dcc3f14ce1463dbe1e0c3"
 
 [[files]]
-file = "mods/structureessentials-1.21.1-5.1.jar"
-hash = "5f18930f7c76dff89dce9837ef3a048b202bf5c942777fb0527311923e01e16f"
-
-[[files]]
 file = "mods/structureessentials-1.21.1-5.2.jar"
 hash = "3246009362a47784af047f0eaf28ef4c1aaee50e3058c0773f3933a972452e7f"
 
