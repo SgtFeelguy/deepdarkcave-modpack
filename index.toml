@@ -1017,6 +1017,10 @@ file = "mods/structureessentials-1.21.1-5.1.jar"
 hash = "5f18930f7c76dff89dce9837ef3a048b202bf5c942777fb0527311923e01e16f"
 
 [[files]]
+file = "mods/structureessentials-1.21.1-5.2.jar"
+hash = "3246009362a47784af047f0eaf28ef4c1aaee50e3058c0773f3933a972452e7f"
+
+[[files]]
 file = "mods/structures-1.2.jar"
 hash = "04554da0395326c6ebab813f337c3b47fdc0e3b63b1d439acdf910d02f0e3770"
 
