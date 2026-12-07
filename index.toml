@@ -357,6 +357,10 @@ file = "mods/bits_n_bobs-2.3.5.jar"
 hash = "3e1647383c6ed1d629b6f20210179d5870bcbf8ba2a2a0ec58af69b53513db68"
 
 [[files]]
+file = "mods/bits_n_tracks-3.0.4.jar"
+hash = "6b9d27be34ae524867fd16d76745d23582ecc0fc12ee9067466748ecf44ca645"
+
+[[files]]
 file = "mods/bookshelf-neoforge-1.21.1-21.1.81.jar"
 hash = "19e88d40da2b6a114c2b808f7fb469d96e66a5379df0a8a43fcb7834498b3e76"
 
@@ -1039,10 +1043,6 @@ hash = "54f3b2403d50ef827c589865f7d804b7e51fb2da716def25ec00a37051fedc01"
 [[files]]
 file = "mods/tfmg-1.21.1-1.3.3a-community.jar"
 hash = "74b2d3ce7628a6d97c55c4999f376d77c111897c30b9c76ee86d2f7803101853"
-
-[[files]]
-file = "mods/tracks-neoforge-1.21.1-1.0.1.jar"
-hash = "b126b2522a129c13ebec6491b8602726bad9a3df201cf906468ba583796125c8"
 
 [[files]]
 file = "mods/valhelsia_core-neoforge-1.21.1-1.1.4.jar"
