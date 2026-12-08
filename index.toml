@@ -565,8 +565,8 @@ file = "mods/epicfightcompat-1.1.0-mc1.21.1-neoforge.jar"
 hash = "df4df816cf8b8faab48bd0e5ca74b5943a8d00d48e8869136626d3e6598b74fa"
 
 [[files]]
-file = "mods/epicscorch-reforged-1.21.1-neoforge-1.1.2.jar"
-hash = "620666440ab764a26f893a7343b45b88687d80196f8b135039828ed6023cadc6"
+file = "mods/epicscorch-reforged-1.21.1-neoforge-1.1.3.jar"
+hash = "d5a2f60ab0ccd8b7fca1a91c310c199ce875855eb523ee3ad12161058f1a00f0"
 
 [[files]]
 file = "mods/etched-5.1.0.jar"
