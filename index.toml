@@ -489,8 +489,8 @@ file = "mods/createmetallurgy-1.0.3-1.21.1.jar"
 hash = "8f1c30c9f800c367a40715e8e6662f736f4547737987dfc30c10172b89b5d93f"
 
 [[files]]
-file = "mods/createpropulsion-1.1.5.jar"
-hash = "5525a3a0c8b1c476cbc467d021e9d1492b58c78de31ed269eb04f169d42db0a1"
+file = "mods/createpropulsion-2.1.jar"
+hash = "87a303f6d47b6f9e3bec2f6acb3cc23fd7ee78963cf439255c5aad6665a08e1a"
 
 [[files]]
 file = "mods/createstructures-neoforge-1.21.1-1.0.0.jar"
