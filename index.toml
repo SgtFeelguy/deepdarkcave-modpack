@@ -789,8 +789,8 @@ file = "mods/lukis-strongholds-v1.0.jar"
 hash = "2837d1ee9799831c810f1eb4c4c09fdb42d0b9ddfab937c472d64acc9c312148"
 
 [[files]]
-file = "mods/manned_cannons-2.0.jar"
-hash = "7a60c2cd590e831b2c3e078cef8728d88d315195c26297cfb82907679aa0a1d7"
+file = "mods/manned_cannons-2.0.1.jar"
+hash = "a052a7fb4c24abaf26cb83c63c40f36affbc367133ab99683a0896418029d7c4"
 
 [[files]]
 file = "mods/mca-neoforge-7.7.36-beta.3+1.21.1.jar"
