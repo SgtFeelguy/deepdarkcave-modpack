@@ -717,6 +717,10 @@ file = "mods/irisveil-0.4.0.jar"
 hash = "5b48035a2469d788a3f9e20e8dd7111be0292d1a8549ac279f4340033b429915"
 
 [[files]]
+file = "mods/isotope-0.2.0.jar"
+hash = "84fe9595d547b68277e70290250d2277ca23c0aa7d2eb8915f44df3c59471aa1"
+
+[[files]]
 file = "mods/jei-1.21.1-neoforge-19.76.1.482.jar"
 hash = "888be62ca773423c9cea78fe85085a8b87da2b4103178c8ca6951515f563ddd2"
 
