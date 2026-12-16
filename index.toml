@@ -309,8 +309,8 @@ file = "mods/aeronauticsdiscovery-2.3.0.jar"
 hash = "f84c16b01da7de19062a75e31898816a436352138a467e8a2f099aac166b00c3"
 
 [[files]]
-file = "mods/ambush-1.1.9.jar"
-hash = "595dc48c5fefbec3a008f01b93598cbada1c5a1e80fc3cdbbd30c2ab53931314"
+file = "mods/ambush-1.1.10-hotfix.jar"
+hash = "59ea301a80ad2803c2a47df1e1efe2f3fc47e5ec91ae5d412a1a9110b58b01eb"
 
 [[files]]
 file = "mods/architectury-13.0.11-neoforge.jar"
@@ -357,8 +357,8 @@ file = "mods/bits_n_bobs-2.3.5.jar"
 hash = "3e1647383c6ed1d629b6f20210179d5870bcbf8ba2a2a0ec58af69b53513db68"
 
 [[files]]
-file = "mods/bits_n_tracks-3.0.4.jar"
-hash = "6b9d27be34ae524867fd16d76745d23582ecc0fc12ee9067466748ecf44ca645"
+file = "mods/bits_n_tracks-3.1.0.jar"
+hash = "6b3dbe089175b8710ab5bb6400b9ba3ab6335e64b2545056013038f8e083efa5"
 
 [[files]]
 file = "mods/bookshelf-neoforge-1.21.1-21.1.81.jar"
@@ -429,8 +429,8 @@ file = "mods/create-high-skies-0.4.3.jar"
 hash = "1cf47ada03b6ab6c955178ca4045ddfdbe54e4ddf54bdf853df65ad1260628bf"
 
 [[files]]
-file = "mods/create-stuff-additions1.21.1_v2.1.4b.jar"
-hash = "4aee9a1af2754609ab31bfebf13dc0d7d648e61e440232dbf9bb3459941e23d5"
+file = "mods/create-stuff-additions_neoforge-1.21.1_v2.1.5a.jar"
+hash = "598bb668a67e9e9c7726c410654e01cf1f17203cba8f8b9ae25d493d31129987"
 
 [[files]]
 file = "mods/create_aeronautics_transmission_linkage-0.2.9.jar"
@@ -441,8 +441,8 @@ file = "mods/create_bb-1.0.8-1.21.1.jar"
 hash = "36a1cf8eaef08254085f9190b6a3130dd787747ee30fb8eeb606d6a6e0f9bf4f"
 
 [[files]]
-file = "mods/create_connected-1.3.3-mc1.21.1.jar"
-hash = "0c5eb9ffb5c8d71e6e2a39023feb85c51adfb10d38949bc47c4abbd53b351a4f"
+file = "mods/create_connected-1.3.4-mc1.21.1.jar"
+hash = "3b270005503a0bad5912d20e58414e1e627cc394bb0bf34f9dd07c4bc2116ffe"
 
 [[files]]
 file = "mods/create_easy_structures-0.2a-neoforge-1.21.1.jar"
@@ -669,8 +669,8 @@ file = "mods/goblins_tyranny-neoforge-1.21.1-1.2.5.jar"
 hash = "b4d307e80f6e3c31d6c7de1fdde599b9ea7f3084694f7fb253612ed4fabf0666"
 
 [[files]]
-file = "mods/goingnuclear-0.512-6-1.jar"
-hash = "189aa1c983f87a2e2e74eb53f361276e6ade100f9358ccef557384408c933f33"
+file = "mods/goingnuclear-0.612.jar"
+hash = "25d7e4769b020f37abf2cbcbd9962723e0cc410c608a06f8b532a6b0e7b38aad"
 
 [[files]]
 file = "mods/hapi-neoforge-1.21.1-1.1.3.jar"
@@ -855,6 +855,10 @@ hash = "f9a51c0e76907d1359d59f9e258160c7dd0b3e87eccd86dee03a4cf7712156eb"
 [[files]]
 file = "mods/pipesnphysics-3.2.1.jar"
 hash = "931daa5e3a1defd1fa8ade2e42f081fc84c01d3f2378d9e835ea6667443255df"
+
+[[files]]
+file = "mods/pipesnphysics-3.3.0.jar"
+hash = "079f9f80c4de29d4215119fffbc893f6fef6e8fb35bf6672d090f7af639ab828"
 
 [[files]]
 file = "mods/player-animation-lib-forge-2.0.4+1.21.1.jar"
