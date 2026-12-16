@@ -929,10 +929,6 @@ file = "mods/sable-neoforge-1.21.1-2.0.6.jar"
 hash = "9c199157843bf953a47dff625fc5bb41c01a90538d35ad18e6996bbcb8a617c2"
 
 [[files]]
-file = "mods/sable_sa_compat-1.0.4.jar"
-hash = "7ec43d925f7379a6c55f0ea9a94f3510baa3e71f1de9b8df01d30a8d4bccf2e3"
-
-[[files]]
 file = "mods/sablecat-1.0.4.jar"
 hash = "a5bce395cf666048e729222dea707bebc2efc30f8c194970a4ff60ab99772771"
 
