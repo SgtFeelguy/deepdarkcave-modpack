@@ -493,6 +493,10 @@ file = "mods/createpropulsion-2.1.jar"
 hash = "87a303f6d47b6f9e3bec2f6acb3cc23fd7ee78963cf439255c5aad6665a08e1a"
 
 [[files]]
+file = "mods/createrancher-1.21.1-1.0.6.jar"
+hash = "3ac4a4a9abd381418dbef2d517a29815ae991946ad6c51cfad1d51fcaa2dff2e"
+
+[[files]]
 file = "mods/createstructures-neoforge-1.21.1-1.0.0.jar"
 hash = "bf0cc84736aad847ed018d4ebfb5f3918f8092898c660206c1c68603b7b58162"
 
