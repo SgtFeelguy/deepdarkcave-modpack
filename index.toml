@@ -669,10 +669,6 @@ file = "mods/glaidens_audio_mod-1.5.4-neoforge-1.21.1.jar"
 hash = "faf7ba5ff657d13090a49a62307f7533ed12c2cc455d3a44fbce219d81454ac4"
 
 [[files]]
-file = "mods/goblins_tyranny-neoforge-1.21.1-1.2.5.jar"
-hash = "b4d307e80f6e3c31d6c7de1fdde599b9ea7f3084694f7fb253612ed4fabf0666"
-
-[[files]]
 file = "mods/goingnuclear-0.612.jar"
 hash = "25d7e4769b020f37abf2cbcbd9962723e0cc410c608a06f8b532a6b0e7b38aad"
 
@@ -799,10 +795,6 @@ hash = "e358c8401b1e29a77e862622fbebf35ac95e15b168074242568a22afaf392ddc"
 [[files]]
 file = "mods/mca-neoforge-7.7.36-beta.3+1.21.1.jar"
 hash = "de4763d34a41cb84ffa392b87cdb23191beddda2323b56552a1a2fcd7c436fc3"
-
-[[files]]
-file = "mods/mcacrime-0.8.0.jar"
-hash = "ece19905e5661b5c4e338c45c1b4d2dd10336d275cdcb30241f168204a53d9f4"
 
 [[files]]
 file = "mods/mcamobcompat-neoforge-0.3.0-1.21.1.jar"
