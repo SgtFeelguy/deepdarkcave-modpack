@@ -309,8 +309,8 @@ file = "mods/aeronauticsdiscovery-2.3.0.jar"
 hash = "f84c16b01da7de19062a75e31898816a436352138a467e8a2f099aac166b00c3"
 
 [[files]]
-file = "mods/ambush-1.1.10-hotfix.jar"
-hash = "59ea301a80ad2803c2a47df1e1efe2f3fc47e5ec91ae5d412a1a9110b58b01eb"
+file = "mods/ambush-1.2.0.jar"
+hash = "0e076d1a6087133cdd060f2c855e9766f951b11bf01eaae83ec320db667480d7"
 
 [[files]]
 file = "mods/architectury-13.0.11-neoforge.jar"
@@ -793,8 +793,8 @@ file = "mods/lukis-strongholds-v1.0.jar"
 hash = "2837d1ee9799831c810f1eb4c4c09fdb42d0b9ddfab937c472d64acc9c312148"
 
 [[files]]
-file = "mods/manned_cannons-2.0.1.jar"
-hash = "a052a7fb4c24abaf26cb83c63c40f36affbc367133ab99683a0896418029d7c4"
+file = "mods/manned_cannons-2.0.2.jar"
+hash = "e358c8401b1e29a77e862622fbebf35ac95e15b168074242568a22afaf392ddc"
 
 [[files]]
 file = "mods/mca-neoforge-7.7.36-beta.3+1.21.1.jar"
