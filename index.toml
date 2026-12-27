@@ -221,10 +221,6 @@ file = "mods/aerocables-0.4.0.jar"
 hash = "33bddfe2eb12473922e008393f8ee24e49d8d004012f85d90d2d28393724fb17"
 
 [[files]]
-file = "mods/aeronauticsdiscovery-2.3.0.jar"
-hash = "f84c16b01da7de19062a75e31898816a436352138a467e8a2f099aac166b00c3"
-
-[[files]]
 file = "mods/ambush-1.2.0.jar"
 hash = "0e076d1a6087133cdd060f2c855e9766f951b11bf01eaae83ec320db667480d7"
 
